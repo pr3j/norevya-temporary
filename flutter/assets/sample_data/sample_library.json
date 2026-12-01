@@ -1,0 +1,214 @@
+{
+  "formatVersion": 1,
+  "collections": [
+    {"name": "Before bed", "description": "Calm, easy reads for winding down"},
+    {"name": "Currently exploring", "description": "What I'm actively working through"}
+  ],
+  "books": [
+    {
+      "title": "The Quiet Turning",
+      "subtitle": "A Novel",
+      "authors": ["Imogen Farrow"],
+      "publisher": "Harrow & Vale",
+      "publicationYear": 2019,
+      "pageCount": 240,
+      "language": "en",
+      "description": "An invented literary novel about a lighthouse keeper's last season on a shrinking coastline, and the visitors who find their way to her door.",
+      "rating": 4.5,
+      "notes": "Reread this every autumn. The pacing is so unhurried.",
+      "difficulty": "easy",
+      "status": "finished",
+      "format": "physical",
+      "favorite": true,
+      "dateAdded": "2026-06-02T09:00:00.000Z",
+      "tags": [
+        {"name": "Fiction", "kind": "genre"},
+        {"name": "Calm", "kind": "mood"},
+        {"name": "Reflective", "kind": "mood"}
+      ],
+      "collections": ["Before bed"]
+    },
+    {
+      "title": "Notes from an Uncertain Kitchen",
+      "authors": ["Priya Sunder"],
+      "publicationYear": 2021,
+      "pageCount": 180,
+      "language": "en",
+      "description": "An invented essay collection about cooking through grief, one imperfect meal at a time.",
+      "difficulty": "easy",
+      "status": "wantToRead",
+      "format": "ebook",
+      "dateAdded": "2026-07-10T09:00:00.000Z",
+      "tags": [
+        {"name": "Nonfiction", "kind": "genre"},
+        {"name": "Comforted", "kind": "mood"}
+      ],
+      "collections": ["Before bed"]
+    },
+    {
+      "title": "The Structural Mind",
+      "subtitle": "Thinking in Systems, Not Steps",
+      "authors": ["Daniel Okafor"],
+      "publicationYear": 2023,
+      "pageCount": 420,
+      "language": "en",
+      "description": "An invented book on systems thinking — how to see the feedback loops and structures behind complex, tangled problems.",
+      "difficulty": "challenging",
+      "status": "reading",
+      "format": "physical",
+      "currentPage": 147,
+      "progressPercent": 0.35,
+      "recommendationEligible": true,
+      "dateAdded": "2026-07-20T09:00:00.000Z",
+      "tags": [
+        {"name": "Nonfiction", "kind": "genre"},
+        {"name": "Focused", "kind": "mood"},
+        {"name": "Motivated", "kind": "mood"}
+      ],
+      "collections": ["Currently exploring"],
+      "readingSessions": [
+        {
+          "startTime": "2026-07-22T20:00:00.000Z",
+          "endTime": "2026-07-22T20:41:00.000Z",
+          "durationMinutes": 41,
+          "pagesRead": 38,
+          "moodBefore": "motivated",
+          "moodAfter": "focused",
+          "focusLevel": 4,
+          "note": "Chapter on feedback loops finally clicked."
+        },
+        {
+          "startTime": "2026-08-02T21:15:00.000Z",
+          "endTime": "2026-08-02T21:47:00.000Z",
+          "durationMinutes": 32,
+          "pagesRead": 27,
+          "moodBefore": "tired",
+          "moodAfter": "focused",
+          "focusLevel": 3
+        }
+      ]
+    },
+    {
+      "title": "Salt and Static",
+      "authors": ["Reiko Tanaka-Voss"],
+      "publicationYear": 2020,
+      "estimatedReadingMinutes": 540,
+      "language": "en",
+      "description": "An invented speculative-fiction story about a coastal town that quietly loses radio contact with the rest of the world.",
+      "difficulty": "moderate",
+      "status": "wantToRead",
+      "format": "audiobook",
+      "dateAdded": "2026-07-15T09:00:00.000Z",
+      "tags": [
+        {"name": "Fiction", "kind": "genre"},
+        {"name": "Escapist", "kind": "mood"}
+      ]
+    },
+    {
+      "title": "A Shorter Way Home",
+      "authors": ["Mateo Ilić"],
+      "publicationYear": 2017,
+      "pageCount": 96,
+      "language": "en",
+      "description": "An invented novella about a long walk home after a funeral, and everything remembered along the way.",
+      "rating": 5,
+      "difficulty": "easy",
+      "status": "finished",
+      "format": "physical",
+      "favorite": true,
+      "dateAdded": "2026-05-18T09:00:00.000Z",
+      "tags": [
+        {"name": "Fiction", "kind": "genre"},
+        {"name": "Comforted", "kind": "mood"},
+        {"name": "Hopeful", "kind": "mood"}
+      ],
+      "collections": ["Before bed"]
+    },
+    {
+      "title": "Field Notes on Attention",
+      "authors": ["Halle Bergström"],
+      "publicationYear": 2022,
+      "pageCount": 150,
+      "language": "en",
+      "description": "An invented set of essays on sustained attention and what a distracted age has done to it.",
+      "difficulty": "moderate",
+      "status": "wantToRead",
+      "format": "pdf",
+      "dateAdded": "2026-07-28T09:00:00.000Z",
+      "tags": [
+        {"name": "Nonfiction", "kind": "genre"},
+        {"name": "Focused", "kind": "mood"}
+      ]
+    },
+    {
+      "title": "The Cartographer's Apprentice",
+      "authors": ["Beatriz Concannon"],
+      "publicationYear": 2016,
+      "pageCount": 310,
+      "language": "en",
+      "description": "An invented fantasy novel about an apprentice mapmaker whose maps start showing places that don't exist yet.",
+      "difficulty": "moderate",
+      "status": "wantToRead",
+      "format": "physical",
+      "dateAdded": "2026-06-25T09:00:00.000Z",
+      "tags": [
+        {"name": "Fiction", "kind": "genre"},
+        {"name": "Curious", "kind": "mood"},
+        {"name": "Inspired", "kind": "mood"}
+      ]
+    },
+    {
+      "title": "A Season of Small Repairs",
+      "authors": ["Community Contributors"],
+      "publicationYear": 2024,
+      "pageCount": 200,
+      "language": "en",
+      "description": "An invented serialized online essay collection about small, deliberate acts of maintenance — of homes, habits, and relationships.",
+      "difficulty": "easy",
+      "status": "wantToRead",
+      "format": "webResource",
+      "availabilityLink": "https://example.com/a-season-of-small-repairs",
+      "dateAdded": "2026-08-05T09:00:00.000Z",
+      "tags": [
+        {"name": "Nonfiction", "kind": "genre"},
+        {"name": "Motivated", "kind": "mood"}
+      ]
+    }
+  ],
+  "journalEntries": [
+    {
+      "title": "Finished The Quiet Turning again",
+      "body": "What stayed with me: the lighthouse itself feels like a character by the end. What I'd like to investigate: whether Farrow has written anything else — this invented author's other invented work, if any exists in this sample library, is worth checking.",
+      "linkedBookTitle": "The Quiet Turning",
+      "createdAt": "2026-06-20T19:30:00.000Z"
+    }
+  ],
+  "learningGoals": [
+    {
+      "title": "Understand systems thinking",
+      "description": "I keep running into tangled, interconnected problems at work and want a better mental toolkit for reasoning about them instead of just reacting to symptoms.",
+      "currentLevel": "Beginner",
+      "desiredOutcome": "Comfortable sketching a rough systems map for a real problem I'm facing",
+      "weeklyMinutesAvailable": 120,
+      "nextAction": "Finish the feedback-loops chapter in The Structural Mind",
+      "targetDate": "2026-11-01T00:00:00.000Z",
+      "stages": [
+        {"name": "Orientation", "completed": true},
+        {"name": "Foundations", "completed": true},
+        {"name": "Core concepts", "completed": false},
+        {"name": "Practice", "completed": false},
+        {"name": "Deeper study", "completed": false},
+        {"name": "Review or project", "completed": false}
+      ],
+      "linkedBookTitles": ["The Structural Mind"],
+      "resources": [
+        {
+          "title": "An Introduction to Feedback Loops",
+          "url": "https://example.com/feedback-loops-intro",
+          "type": "article",
+          "description": "An invented short primer on reinforcing vs. balancing feedback loops."
+        }
+      ]
+    }
+  ]
+}
